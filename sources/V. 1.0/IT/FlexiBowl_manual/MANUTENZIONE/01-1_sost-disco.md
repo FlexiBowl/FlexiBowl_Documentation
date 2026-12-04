@@ -13,6 +13,10 @@ Assicurarsi che il FlexiBowl® sia **spento e fermo** prima di procedere con la 
 Alcune parti interessate dal processo di manutenzione qua descritto possono aver raggiunto {ref}`alte temperature <temp>` durante il funzionamento, assicurarsi di lasciare il FlexiBowl® spento sufficientemente a lungo affinchè tutte le sue parti possano essere maneggiate in sicurezza.
 :::
 
+:::{warning}
+I {ref}`Flexi Disc Anti-Roll Spike FDA <superfici>`, nelle versioni Beige Spike FDA e Grey Spike FDA, presentano una superficie costituita da elementi sporgenti a punta. In caso di contatto, tali elementi possono esporre l'operatore al rischio di abrasione, taglio e urto. Durante le operazioni di installazione, regolazione, pulizia o manutenzione in prossimità del disco, indossare idonei guanti di protezione.
+:::
+
 ## Superfici (FlexiBowl® 500-650-800-1200)
 
 ### Cosa serve?

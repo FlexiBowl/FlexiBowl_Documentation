@@ -273,25 +273,20 @@ Gli illuminatori infrarossi emettono luce non visibile e perciò possono apparir
 ### Temperatura
 
 ::::{warning}
-In condizioni di utilizzo intenso o ambienti caldi, alcuni componenti del sistema possono raggiungere temperature elevate:
+In applicazioni gravose, verificare la temperatura della superficie esterna della calotta stringi-disco, indicata nell'immagine, che rappresenta la zona più calda del FlexiBowl®.
 
-- Calotta stringi-disco: fino a 65°C
-- Motore: fino a 80°C
+**La temperatura di tale superficie non deve superare i 65°C.**
 
-Il pianale superiore del telaio può presentare una zona calda ampia circa quanto il foro centrale ampliato del 25%:
+Sono considerate gravose, a titolo esemplificativo, le applicazioni caratterizzate da carichi elevati o con elevata inerzia, elevata frequenza dei cicli, funzionamento prolungato, temperatura ambiente elevata o ventilazione limitata.
+
+In tali applicazioni, è responsabilità dell'integratore valutare l'accessibilità della superficie indicata e adottare, ove necessario, misure adeguate per impedrine il contatto durante il funzionamento e consentirne l'accesso solamente dopo un sufficiente raffreddamento.
 
 :::{figure} ../../../../_shared/media/images/FB800_zone-calde.PNG
     :width: 80%
     :align: center
 :::
 
-{strong}`NOTA:` Questi valori sono stati ottenuti facendo funzionare il FlexiBowl® in maniera continuativa per due settimane in un ambiente ristretto e privo di ventilazione utilizzando i seguenti parametri:
-
-:::{raw} html
-<p class="centered-params">
-  Move 90° <br> Pause 1000 ms <br> Shake +45° -45° <br> Pause 1000 ms
-</p>
-:::
+In caso di superamento del limite, arrestare il dispositivo e verificare le condizioni di utilizzo e di installazione. Non rimettere in servizio il FlexiBowl® finché la causa del surriscaldamento non è stata individuata ed eliminata.
 
 ::::
 
@@ -301,6 +296,16 @@ Le vibrazioni prodotte dalla macchina, in funzione delle modalità di conduzione
 
 :::{warning}
 Un’ eccessiva vibrazione può solo essere causata da un guasto meccanico che deve essere immediatamente segnalato ed eliminato, per non pregiudicare la sicurezza della linea e degli operatori.
+:::
+
+### Proiezione di parti in lavorazione
+
+:::{warning}
+Parametri di movimentazione non adeguati, componenti con caratteristiche particolare, accumuli, inceppamenti o configurazioni non corrette degli accessori possono causare la proiezione dei componenti. Durante la messa in servizio, iniziare le prove con parametri ridotti e aumentarli progressivamente, verificando che i componenti rimangano contenuti nel FlexiBowl®.
+
+L'integratore deve valutare il rischio nella configurazione definitiva e, se necessario, predisporre ripari adeguati affinché eventuali componenti proiettati non possano raggiungere le persone.
+
+In caso di proiezione, arrestare il dispositivo ed eliminarne la causa prima della rimessa in servizio.
 :::
 
 ### Compatibilità elettromagnetica
@@ -398,28 +403,6 @@ Di seguito per ogni rischio residuo viene fornita una descrizione, la zona o par
   <tbody>
     <tr>
       <td style="text-align: center;">
-        <strong>PERICOLI DOVUTI ALLA MOVIMENTAZIONE</strong><br><br>
-        <small style="color: #666;">PITTOGRAMMI:</small>
-        <div class="pittogrammi-container">
-          <img src="../../../../_shared/media/images/attenzione.png" alt="attenzione" width="60">
-          <img src="../../../../_shared/media/images/muletto1.png" alt="muletto1" width="60">
-          <img src="../../../../_shared/media/images/omino.png" alt="omino" width="60">
-        </div>
-      </td>
-      <td>
-        Le procedure di movimentazione sono descritte al capitolo <strong>"Trasporto e installazione"</strong> del presente manuale d'istruzioni.<br>
-        <strong>Rischio residuo:</strong><br>
-        Le operazioni di:
-        <ul>
-            <li>scarico degli imballi,</li>
-            <li>apertura degli imballi,</li>
-            <li>movimentazione della macchina</li>
-        </ul>
-        espongono gli operatori al rischio di carichi sospesi e schiacciamento. Tali operazioni devono essere svolte esclusivamente da personale specializzato nella conduzione di mezzi di sollevamento e che sia stato opportunamente addestrato allo scopo.
-      </td>
-    </tr>
-    <tr>
-      <td style="text-align: center;">
         <strong>PERICOLO DI ABRASIONE, TAGLIO, URTO</strong><br><br>
         <small style="color: #666;">PITTOGRAMMI:</small>
         <div class="pittogrammi-container">
@@ -428,7 +411,7 @@ Di seguito per ogni rischio residuo viene fornita una descrizione, la zona o par
         </div>
       </td>
       <td>
-        A causa della presenza di sporgenze appuntite sui <strong>"Rotary Disc"</strong> con Spike, l'operatore potrebbe essere esposto al pericolo di abrasione e/o taglio in caso di contatto con esse.<br> Indossare gli opportuni D.P.I. in caso di operazioni nelle vicinanze di tali <strong>"Rotary Disc"</strong>.
+        I <a href="SUPERFICI.md">Flexi Disc Anti-Roll Spike FDA</a>, nelle versioni Beige Spike FDA e Grey Spike FDA, presentano una superficie costituita da elementi sporgenti a punta. In caso di contatto, tali elementi possono esporre l'operatore al rischio di abrasione, taglio e urto. Durante le operazioni di installazione, regolazione, pulizia o manutenzione in prossimità del disco, indossare idonei guanti di protezione.
       </td>
     </tr>
     <tr>
@@ -464,18 +447,6 @@ Di seguito per ogni rischio residuo viene fornita una descrizione, la zona o par
         L'operatore può subire danni alla vista se osserva per un lasso di tempo prolungato l'intensa luce del <strong>"Backlight"</strong>.
       </td>
     </tr>
-    <tr>
-      <td style="text-align: center;">
-        <strong>PERICOLO DERIVANTE DA POLVERI, SCHEGGE, ECC.</strong><br><br>
-        <small style="color: #666;">PITTOGRAMMI:</small>
-        <div class="pittogrammi-container">
-          <img src="../../../../_shared/media/images/attenzione.png" alt="attenzione" width="60">
-        </div>
-      </td>
-      <td>
-        Al termine del ciclo di lavoro potrebbero restare sul <strong>"Rotary Disc"</strong> della macchina una serie di residui delle parti alimentate o accumuli di polveri.<br> Procedere ad un'accurata pulizia del <strong>"Rotary Disc"</strong> dopo ogni utilizzo, come descritto all'interno del cap.7 del presente manuale.
-      </td>
-    </tr>
   </tbody>
 </table>
 :::
@@ -501,24 +472,26 @@ Nella tabella di seguito sono elencati i pittogrammi presenti sulla macchina, so
 :widths: 30 60
 :header-rows: 1
 
-* - Pittogramma
-  - Descrizione
+* - Modello
+  - Pittogrammi
 
-* - :::{figure} ../../../../_shared/media/images/manutenzione.png
+* - Remote Electronic Cabinet (per FlexiBowl® 200-350)
+  - :::{figure} ../../../../_shared/media/images/pittogrammi-rack.png
     :width: 80%
     :align: center
     :::
-  - **PERICOLO! SOLO IL PERSONALE AUTORIZZATO PUÒ ESEGUIRE LAVORI DI MANUTENZIONE O RIPARAZIONE.**
 
-    Indica un divieto ad eseguire lavori di manutenzione o riparazione a personale non autorizzato.
-
-* - :::{figure} ../../../../_shared/media/images/disconnettere.png
+* - FlexiBowl® 200-350
+  - :::{figure} ../../../../_shared/media/images/pittogrammi-fb350.png
     :width: 80%
     :align: center
     :::
-  - **ATTENZIONE! DISCONNETTERE L’ALIMENTAZIONE ELETTRICA PRIMA DI ESEGUIRE OPERAZIONI DI PULIZIA O MANUTENZIONE.**
 
-    Indica un divieto ad eseguire lavori di manutenzione o pulizia non prima di aver staccato l’alimentazione elettrica.
+* - FlexiBowl® 500-650-800-1200
+  - :::{figure} ../../../../_shared/media/images/pittogrammi-fb800.png
+    :width: 80%
+    :align: center
+    :::
 
 ::::
 
